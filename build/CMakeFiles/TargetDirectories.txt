@@ -1,0 +1,3 @@
+/home/adeog/object-detect/build/CMakeFiles/object_detect.dir
+/home/adeog/object-detect/build/CMakeFiles/edit_cache.dir
+/home/adeog/object-detect/build/CMakeFiles/rebuild_cache.dir
